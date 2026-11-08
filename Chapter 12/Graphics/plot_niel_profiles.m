@@ -1,16 +1,16 @@
 % plot_niel_profiles.m
 % NIEL of protons (a) and electrons (b) in SiC, GaAs, GaN, Si, InAs and InP vs energy, from
 % the SR-NIEL sheet of the Chapter 12 NIEL/SCREAM workbook (values from the SR-NIEL
-% calculator, www.sr-niel.org; M. J. Boschini, P. G. Rancoita, M. Tacconi): the book's
-% Chapter 12, Figure 8. The workbook's own proton chart plots five of the six materials
-% against the row number instead of the energy; this script uses the energies.
+% calculator, www.sr-niel.org; M. J. Boschini, P. G. Rancoita, M. Tacconi): the two charts
+% on that sheet (the book's Figure 8). The workbook's own proton chart plots five of the six
+% materials against the row number instead of the energy; this script uses the energies.
 %
 % Support material for A. R. Peters and M. Preindl, "Space-Based Directed Energy:
 % Power Electronic Systems, Science & Solutions" (Springer Nature), Chapter 12.
 % Authors: A. R. Peters and M. Preindl. License: CC BY-SA 4.0 (see LICENSE.md).
-% Requires: MATLAB R2021a or later, no toolboxes. Tested with R2026b.
+% Requires: MATLAB R2019b or later, no toolboxes. Tested with R2026b.
 % Inputs: Textbook Working File Space Radiation NIEL and SCREAM Tool v1.xlsx (sheet SR-NIEL).
-% Outputs: 1 figure, saved as niel_profiles.png (600 dpi) and niel_profiles.pdf in this folder.
+% Outputs: 1 figure, saved as niel_profiles.png in this folder.
 
 here = fileparts(mfilename('fullpath'));
 wb = fullfile(here, '..', 'Textbook Working File Space Radiation NIEL and SCREAM Tool v1.xlsx');
@@ -22,9 +22,9 @@ first = [9 37 65 93 121 149];                       % first data row of each blo
 styles = {'-', ':', '--', '--', '-', '-.'};
 colors = [0.12 0.33 0.48; 0.93 0.49 0.19; 0.08 0.36 0.16; 0.20 0.65 0.86; 0.60 0.17 0.55; 0.38 0.65 0.20];
 
-f = figure('Units', 'inches', 'Position', [1 1 6.46 2.49], 'Color', 'w');
+f = figure('Units', 'pixels', 'Position', [100 100 620 239], 'Color', 'w');
 if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
-t = tiledlayout(f, 1, 2, 'TileSpacing', 'loose', 'Padding', 'compact');
+t = tiledlayout(f, 1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
 spec = struct('title', {'Proton SR-NIEL', 'Electron SR-NIEL'}, 'xcol', {1, 6}, 'ycol', {3, 8}, ...
     'xlabel', {'Proton Energy (MeV)', 'Electron Energy (MeV)'}, 'xlim', {[0.1 1000], [0.1 10]}, ...
     'xtick', {10.^(-1:3), 10.^(-1:1)}, 'ylim', {[1e-3 1], [1e-5 1e-4]}, ...
@@ -46,8 +46,7 @@ for p = 1:2
     title(ax, spec(p).title, 'FontSize', 10, 'FontWeight', 'bold');
     legend(ax, 'Location', spec(p).legend, 'FontSize', 9, 'Box', 'off');
 end
-exportgraphics(f, fullfile(here, 'niel_profiles.png'), 'Resolution', 600);
-exportgraphics(f, fullfile(here, 'niel_profiles.pdf'), 'ContentType', 'vector');
+print(f, fullfile(here, 'niel_profiles.png'), '-dpng', '-r192');
 
 function x = tonum(v)
 % Numeric value of a spreadsheet cell; NaN for text and empty cells.
