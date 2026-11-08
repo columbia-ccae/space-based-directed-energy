@@ -3,7 +3,6 @@
 % receiver on the near side of the Moon and to a lunar probe in transit: line of sight
 % (blocked by the Earth or the Moon), distances, and received power and power density
 % at 10 and 95 GHz over 30 days.
-% From the authors' Word document "Cislunar Lunar Trajectory Orbital Analysis Code.docx".
 % The probe's initial state and the numerical propagator settings are those of the
 % MathWorks example "Model a Lunar Free-Return Trajectory in Satellite Scenario Using
 % Numerical Orbit Propagation" (Aerospace Toolbox documentation).
@@ -12,7 +11,7 @@
 % The scenario starts at the epoch of the probe's state (17 Nov 2022); the probe is
 % evaluated during its free return only. The Moon's position comes from planetEphemeris.
 % The relay from the probe to the far side of the Moon is not modelled.
-% Revised October 2026: rebuilt from an unfinished draft.
+% Revised October 2026.
 %
 % Support material for A. R. Peters and M. Preindl, "Space-Based Directed Energy:
 % Power Electronic Systems, Science & Solutions" (Springer Nature), Chapter 10.
@@ -27,7 +26,7 @@
 P_tx  = 12e3;            % transmitted RF power [W]
 D_tx  = 3;               % SBSP transmit dish diameter [m]
 D_rx  = 3;               % receive dish diameter on the Moon and on the probe [m]
-eta   = 0.60;            % aperture efficiency (the draft's value; 0.76 for a good dish)
+eta   = 0.60;            % aperture efficiency (assumed; 0.76 for a good dish)
 freqs = [10e9, 95e9];    % power beaming frequencies [Hz]
 R_E = 6378.137e3;        % Earth equatorial radius [m]
 R_M = 1737.4e3;          % Moon mean radius [m]

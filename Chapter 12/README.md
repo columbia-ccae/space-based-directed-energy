@@ -28,4 +28,4 @@ The NEW SCREAM sheet also shows figures from:
 - T. J. Woike, "EOL performance comparison of GaAs/Ge and Si BSF/R solar arrays", NASA, 1993 ([NTRS 19940006926](https://ntrs.nasa.gov/citations/19940006926));
 - T. W. Kerslake and E. D. Gustafson, "On-orbit performance degradation of the International Space Station P6 photovoltaic arrays", NASA TM, 2003, Fig. 2 ([NTRS 20030068268](https://ntrs.nasa.gov/citations/20030068268));
 - A. R. Lozinski et al., "Solar cell degradation due to proton belt enhancements during electric orbit raising to GEO", *Space Weather* 17, 1059 (2019), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/);
-- S. R. Messenger et al., "SCREAM: A new code for solar cell degradation prediction using the displacement damage dose approach", 35th IEEE PVSC, 2010, Fig. 11.
+- S. R. Messenger et al., "SCREAM: A new code for solar cell degradation prediction using the displacement damage dose approach", 35th IEEE PVSC, 2010, Fig. 11 ([doi:10.1109/PVSC.2010.5614713](https://doi.org/10.1109/PVSC.2010.5614713)).

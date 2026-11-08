@@ -1,7 +1,6 @@
 % tcs_radiator_vs_collector_area.m
 % Radiator area needed to reject the waste heat of a PV collector, vs collector area,
 % for radiator temperatures of 300, 350 and 400 K.
-% From the authors' Word document "TCS Matlab Model for Radiator Area vs Collector Area.docx".
 % Solar constant 1368 W/m^2 and linear axes, as in the book's Section 6.3.1 table and
 % Figure 3; the table values are printed.
 %

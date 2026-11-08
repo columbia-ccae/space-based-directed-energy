@@ -1,7 +1,6 @@
 % advanced_solar_mj_sq_fresnel.m
 % Shockley-Queisser efficiency vs bandgap under AM0, Fresnel and cosine losses, and 2-
 % and 3-junction bandgap optimisation by grid search.
-% From the authors' Word document "Advanced Solar Cell Matlab Model for Space PV.docx".
 % Revised October 2026: J0 integrated above the bandgap; loop variable no longer c.
 %
 % Support material for A. R. Peters and M. Preindl, "Space-Based Directed Energy:

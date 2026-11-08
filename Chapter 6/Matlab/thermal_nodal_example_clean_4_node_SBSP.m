@@ -150,7 +150,6 @@ if T1_peak - 273.15 > T1_limit
 end
 
 %% 4) Orbit-dependent heating model
-% (from the authors' Word document 'TCS Matlab Model for Basic Orbit-dependent Heating.docx')
 T_orbit = 5400;   % orbit period [s], ~90 min LEO
 frac_eclipse = 0.35;  % fraction of orbit in eclipse
 

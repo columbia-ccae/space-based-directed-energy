@@ -1,7 +1,6 @@
 % liion_thermal_degradation_model.m
 % Arrhenius reaction rates of three example electrolytes, and Li-ion capacity fade vs
 % cycle count for duty cycles of 20, 50 and 80 %.
-% From the authors' Word document "Lithium Ion Battery Thermal and Degradation Model.docx".
 % degradation_constant is the fade per cycle at T_ref (revised October 2026).
 %
 % Support material for A. R. Peters and M. Preindl, "Space-Based Directed Energy:

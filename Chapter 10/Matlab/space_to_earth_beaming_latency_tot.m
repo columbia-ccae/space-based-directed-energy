@@ -8,8 +8,7 @@
 % Chapter 10). The satellites' 45 deg half-angle antennas cover the whole 30 deg
 % elevation cone at both altitudes, so steering them adds no ToT here. Atmospheric
 % drag is negligible at these altitudes and is not modelled.
-% From the authors' Word document "Space to Earth Power Beaming Use-Case with Latency and Refined ToT.docx".
-% Revised October 2026: rebuilt from an unfinished draft.
+% Revised October 2026.
 %
 % Support material for A. R. Peters and M. Preindl, "Space-Based Directed Energy:
 % Power Electronic Systems, Science & Solutions" (Springer Nature), Chapter 10.

@@ -2,7 +2,6 @@
 % GaInP/GaAs/Ge triple-junction cell under AM0: subcell currents, current matching, Voc
 % and output power vs incidence angle.
 % Approximations: unity IQE, radiative J0, fill factor from the empirical Voc formula.
-% From the authors' Word document "3 junction stack GaInP_GaAs_Ge AM0 response.docx".
 % Revised October 2026: J0 integrated above the bandgap; Ge absorbs up to its cutoff.
 %
 % Support material for A. R. Peters and M. Preindl, "Space-Based Directed Energy:

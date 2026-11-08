@@ -1,7 +1,6 @@
 % battery_multi_orbit_thermal_coupling.m
 % Battery temperature over one LEO, MEO and GEO orbit (sunlit/eclipse) and the resulting
 % Arrhenius-scaled capacity fade.
-% From the authors' Word document "Multi-Orbit Battery Degradation Model with Thermal Coupling .docx".
 % Revised October 2026: eclipse fraction (asin), eclipse-driven thermal profile,
 % Arrhenius rate referenced to a reference temperature.
 %

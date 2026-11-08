@@ -2,7 +2,6 @@
 % Monthly delta-v and propellant to keep a Sun-tracking PV platform on station
 % against solar radiation pressure (SRP), for array areas of 20-2000 m^2 at four
 % altitudes.
-% From the authors' Word document "Matlab code for Orbital Drift Correction Calculations.docx".
 %
 % Model: for a Sun-tracking array, the SRP acceleration F = P0*Cr*A/m has an
 % almost fixed direction over an orbit. Averaged over a circular orbit it does not
