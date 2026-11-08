@@ -1,0 +1,19 @@
+# NIEL of electrons in InP (NRL; displacement threshold 6.7 eV for In, 8.7 eV for P), as tabulated by Summers et al. (1993); "-" entries written as 0
+# Source: G. P. Summers, E. A. Burke, P. Shapiro, S. R. Messenger and R. J. Walters, "Damage correlations in semiconductors exposed to gamma, electron and proton radiations", IEEE Trans. Nucl. Sci. 40(6), 1372-1379 (1993), Appendix, doi:10.1109/23.273529
+energy_MeV,niel_MeVcm2_per_g
+2.0000e-01,3.8830e-06
+3.0000e-01,6.7130e-06
+5.0000e-01,1.7190e-05
+7.0000e-01,2.4820e-05
+1.0000e+00,3.3480e-05
+2.0000e+00,5.2230e-05
+3.0000e+00,6.3700e-05
+5.0000e+00,7.8700e-05
+7.0000e+00,8.8790e-05
+1.0000e+01,9.9480e-05
+2.0000e+01,1.1990e-04
+3.0000e+01,1.3130e-04
+5.0000e+01,1.4480e-04
+7.0000e+01,1.5290e-04
+1.0000e+02,1.6060e-04
+2.0000e+02,1.7210e-04

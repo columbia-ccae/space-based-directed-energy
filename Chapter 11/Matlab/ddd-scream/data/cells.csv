@@ -1,0 +1,24 @@
+# Characteristic degradation curves of the displacement damage dose (DDD) method, P/P0 = 1 - C*log10(1 + D/Dx):
+#   protons: Cp, Dxp against the proton DDD; electrons: Ce, Dxe against the 1-MeV-equivalent electron DDD
+#   De = NIEL(1 MeV)^(1-n) * integral(phi(E) * NIEL(E)^n dE), with the NIEL table named in column niel (data/niel_*_<niel>.csv).
+#   Rows with a common C may give Rep (the factor on De in Dd = Dp + Rep*De) instead of Ce and Dxe; then Ce = Cp, Dxe = Dxp/Rep.
+# The niel column names the NIEL the curve was fitted with, one table for both particles or 'protons|electrons':
+#   GaAs_Summers1993 = NRL's GaAs NIEL of Summers et al. (1993), threshold 10 eV, used for the fits of Walters et al. (2004);
+#   GaAs = SR-NIEL, threshold 10 eV, used by Baur et al.; for the later NRL fit (2007) the best public match of NRL's NIEL of
+#   that time is SR-NIEL for protons (within 3 % of the proton NIEL of Jun et al. 2003 quoted by Messenger et al. 2010) and
+#   Summers 1993 for electrons (2.66e-5 MeV cm2/g at 1 MeV, as quoted there). Pmax is called Pmp in some sources.
+# Add a cell or parameter by adding a row.
+cell,parameter,niel,Cp,Dxp_MeV_per_g,Ce,Dxe_MeV_per_g,Rep,n,source
+Emcore ATJ (InGaP/GaAs/Ge),Pmax,GaAs|GaAs_Summers1993,0.199,1.2e9,,,0.17,1.8,"R. J. Walters et al., NASA/CP-2007-214494 (2007), p. 29, Fig. 8, values in the figure (NTRS 20090022289)"
+GaAs/Ge SJ (MPTB),Isc,GaAs_Summers1993,0.153,2.36e9,0.153,3e9,,1.7,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 1 and p. 6 (NTRS 20050071537)"
+GaAs/Ge SJ (MPTB),Voc,GaAs_Summers1993,0.112,1.81e9,0.112,2e9,,1.7,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 1 and p. 6 (NTRS 20050071537)"
+GaAs/Ge SJ (MPTB),Imp,GaAs_Summers1993,0.236,5.2e9,0.236,6e9,,1.7,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 1 and p. 6 (NTRS 20050071537)"
+GaAs/Ge SJ (MPTB),Vmp,GaAs_Summers1993,0.128,1.9e9,0.128,3e9,,1.7,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 1 and p. 6 (NTRS 20050071537)"
+GaAs/Ge SJ (MPTB),Pmax,GaAs_Summers1993,0.261,1.57e9,0.261,2.7e9,,1.7,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 1 and p. 6 (NTRS 20050071537)"
+Spectrolab 3J,Pmax,GaAs_Summers1993,0.27,1.70e9,0.31,5.143e9,,1.4,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 3 (NTRS 20050071537)"
+Spectrolab 3J EOL,Pmax,GaAs_Summers1993,0.30,3.17e9,0.26,7.492e9,,1.7,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 3 (NTRS 20050071537)"
+Spectrolab 2J,Pmax,GaAs_Summers1993,0.30,2.56e9,0.31,6.07e9,,1.1,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 3 (NTRS 20050071537)"
+Spectrolab 2J EOL,Pmax,GaAs_Summers1993,0.30,3.28e9,0.28,7.281e9,,1.0,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 3 (NTRS 20050071537)"
+Tecstar 3J,Pmax,GaAs_Summers1993,0.25,1.04e9,0.27,3.437e9,,1.2,"R. J. Walters, T. L. Morton and S. R. Messenger, NASA/TP-2004-213338 (2004), Table 3 (NTRS 20050071537)"
+Azur 3G28,Pmax,GaAs,0.19,1.75e9,0.19,1.75e9,,1,"C. Baur et al., ICATPP 2013, arXiv:1312.0402, p. 9: one curve for electrons and protons, SR-NIEL GaAs, threshold 10 eV"
+GaAs/Ge SJ (Anspaugh data),Pmax,GaAs,0.26,1.17e9,0.26,1.17e9,,1,"C. Baur et al., ICATPP 2013, arXiv:1312.0402, p. 7: one curve for electrons and protons, SR-NIEL GaAs, threshold 10 eV"

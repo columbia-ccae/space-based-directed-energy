@@ -1,0 +1,31 @@
+# NIEL of protons in GaAs (NRL; displacement threshold 10 eV for Ga and As), as tabulated by Summers et al. (1993); "-" entries written as 0
+# Source: G. P. Summers, E. A. Burke, P. Shapiro, S. R. Messenger and R. J. Walters, "Damage correlations in semiconductors exposed to gamma, electron and proton radiations", IEEE Trans. Nucl. Sci. 40(6), 1372-1379 (1993), Appendix, doi:10.1109/23.273529
+energy_MeV,niel_MeVcm2_per_g
+1.0000e-04,0.0000e+00
+1.0000e-03,1.1500e+01
+2.0000e-03,8.0710e+00
+3.0000e-03,6.2750e+00
+5.0000e-03,4.4340e+00
+7.0000e-03,3.4790e+00
+1.0000e-02,2.6640e+00
+2.0000e-02,1.5510e+00
+3.0000e-02,1.1180e+00
+5.0000e-02,7.3380e-01
+7.0000e-02,5.5360e-01
+1.0000e-01,4.0930e-01
+2.0000e-01,2.2510e-01
+3.0000e-01,1.5780e-01
+5.0000e-01,1.0050e-01
+7.0000e-01,7.4410e-02
+1.0000e+00,5.4020e-02
+2.0000e+00,2.8860e-02
+3.0000e+00,1.9930e-02
+5.0000e+00,1.2480e-02
+7.0000e+00,9.1550e-03
+1.0000e+01,6.5880e-03
+2.0000e+01,4.6930e-03
+3.0000e+01,4.0280e-03
+5.0000e+01,3.7490e-03
+7.0000e+01,3.6400e-03
+1.0000e+02,3.4900e-03
+2.0000e+02,3.9300e-03

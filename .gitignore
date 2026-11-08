@@ -1,0 +1,31 @@
+# macOS Finder metadata
+.DS_Store
+
+# Windows Explorer metadata
+Thumbs.db
+
+# Microsoft Office lock/owner files (e.g. "~$document.docx")
+~$*
+
+# Dropbox folder markers
+.dropbox
+
+# Java crash logs (e.g. from SCREAM)
+hs_err_pid*.log
+
+# MATLAB editor autosave files
+*.asv
+
+# ITU-R P.618 digital maps: Chapter 10/Matlab/get_itu_maps.m stores them outside the
+# repository; ignored here in case they are unpacked into a working folder
+ITURDigitalMaps*
+ITURP618v14DigitalMaps*
+iturp618v14Maps.mat
+/Chapter 10/Matlab/maps.mat
+/Chapter 10/Matlab/p836.mat
+/Chapter 10/Matlab/p837.mat
+/Chapter 10/Matlab/p840.mat
+
+# Material held back from publication (third-party or not yet cleared): kept on
+# the authors' disks in each chapter's Private/ folder, never committed
+Private/

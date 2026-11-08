@@ -1,0 +1,47 @@
+# Shield materials. Tables in data/nist/ (NIST ESTAR and PSTAR, Standard Reference Database 124; see data/nist/index.csv).
+#   electrons: ESTAR table key (ESTAR computes any composition, so every material has its own electron table).
+#   protons:   pstar:<key>  NIST PSTAR table of the material itself
+#              bragg:<key>=<w>;...  Bragg additivity of PSTAR tables with mass fractions w (the method NIST uses for most compounds)
+#              scaled:<key>  PSTAR table of a similar material times the ratio of the Bethe stopping powers of the two
+#                            compositions above 1 MeV (constant below); see README, "Shield materials".
+#   density: NIST's value unless noted. Add a material by adding a row (and its ESTAR table).
+material,density_g_per_cm3,electrons,protons,description
+CMG,2.55,pyrex,pstar:pyrex,"Ceria-doped borosilicate coverglass; borosilicate (Pyrex) tables; density as in SPENVIS EQFLUX for CMG"
+borosilicate,2.23,pyrex,pstar:pyrex,"Borosilicate glass (Pyrex, Corning 7740)"
+fused silica,2.20,silicon_dioxide,pstar:silicon_dioxide,"Fused silica coverglass; SiO2 tables at 2.20 g/cm3"
+SiO2,2.32,silicon_dioxide,pstar:silicon_dioxide,"Silicon dioxide"
+DC 93-500,1.08,pdms,bragg:silicon_dioxide=0.40511;silicon=0.18938;polyethylene=0.37832;hydrogen=0.02719,"Silicone adhesive (polydimethylsiloxane C2H6OSi); density 1.08 as in Messenger et al. (2010); protons: SiO2 + Si + polyethylene + H with the composition of PDMS"
+MgF2,3.148,magnesium_fluoride,scaled:calcium_fluoride,"Magnesium fluoride antireflection coating; handbook density"
+ITO,7.14,ito,scaled:tin,"Indium tin oxide, 90 % In2O3 + 10 % SnO2 by mass"
+In2O3,7.18,indium_oxide,scaled:tin,"Indium oxide"
+ZnO,5.61,zinc_oxide,scaled:copper,"Zinc oxide"
+Al2O3,3.97,aluminum_oxide,pstar:aluminum_oxide,"Aluminum oxide (sapphire)"
+Si,2.33,silicon,pstar:silicon,"Silicon"
+Ge,5.323,germanium,pstar:germanium,"Germanium"
+GaAs,5.31,gallium_arsenide,scaled:germanium,"Gallium arsenide"
+InP,4.81,indium_phosphide,scaled:tin,"Indium phosphide"
+Al,2.699,aluminum,pstar:aluminum,"Aluminum"
+Al 2024,2.78,aluminum_2024,scaled:aluminum,"Aluminum alloy 2024, nominal composition Al 93.5, Cu 4.4, Mg 1.5, Mn 0.6 % by mass"
+Ti,4.54,titanium,pstar:titanium,"Titanium"
+Ti6Al4V,4.43,ti6al4v,scaled:titanium,"Titanium alloy Ti-6Al-4V (Ti 90, Al 6, V 4 % by mass)"
+stainless steel,8.00,stainless_steel_304,scaled:iron,"Stainless steel 304, nominal composition Fe 70, Cr 19, Ni 9, Mn 2 % by mass"
+Fe,7.874,iron,pstar:iron,"Iron"
+Cu,8.96,copper,pstar:copper,"Copper"
+Mo,10.22,molybdenum,pstar:molybdenum,"Molybdenum"
+Ag,10.5,silver,pstar:silver,"Silver"
+Sn,7.31,tin,pstar:tin,"Tin"
+Ta,16.654,tantalum,scaled:tungsten,"Tantalum"
+W,19.3,tungsten,pstar:tungsten,"Tungsten"
+Pt,21.45,platinum,pstar:platinum,"Platinum"
+Au,19.32,gold,pstar:gold,"Gold"
+Pb,11.35,lead,pstar:lead,"Lead"
+Kapton,1.42,kapton,pstar:kapton,"Kapton polyimide film"
+Mylar,1.40,mylar,pstar:mylar,"Mylar (polyethylene terephthalate)"
+Kevlar,1.44,kevlar,bragg:amorphous_carbon=0.70580;hydrogen=0.04231;nitrogen=0.11758;oxygen=0.13431,"Kevlar aramid (C14H10N2O2); manufacturer density"
+CFRP,1.60,cfrp,bragg:graphite=0.65;amorphous_carbon=0.25934;hydrogen=0.02487;oxygen=0.06580,"Carbon-fibre/epoxy composite, assumed 65 % carbon fibre + 35 % bisphenol-A epoxy (C21H24O4) by mass; typical density"
+graphite,1.7,graphite,pstar:graphite,"Graphite"
+polyethylene,0.94,polyethylene,pstar:polyethylene,"Polyethylene"
+PMMA,1.19,pmma,pstar:pmma,"Polymethyl methacrylate"
+Teflon,2.2,teflon,pstar:teflon,"Polytetrafluoroethylene"
+CaF2,3.18,calcium_fluoride,pstar:calcium_fluoride,"Calcium fluoride"
+air,0.00120479,air,pstar:air,"Dry air near sea level"

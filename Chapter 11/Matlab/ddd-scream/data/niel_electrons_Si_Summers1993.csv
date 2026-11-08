@@ -1,0 +1,19 @@
+# NIEL of electrons in Si (NRL; displacement threshold 21 eV), as tabulated by Summers et al. (1993); "-" entries written as 0
+# Source: G. P. Summers, E. A. Burke, P. Shapiro, S. R. Messenger and R. J. Walters, "Damage correlations in semiconductors exposed to gamma, electron and proton radiations", IEEE Trans. Nucl. Sci. 40(6), 1372-1379 (1993), Appendix, doi:10.1109/23.273529
+energy_MeV,niel_MeVcm2_per_g
+2.0000e-01,0.0000e+00
+3.0000e-01,6.4810e-06
+5.0000e-01,1.6290e-05
+7.0000e-01,2.3200e-05
+1.0000e+00,3.1420e-05
+2.0000e+00,5.0690e-05
+3.0000e+00,6.3660e-05
+5.0000e+00,8.1060e-05
+7.0000e+00,9.2820e-05
+1.0000e+01,1.0510e-04
+2.0000e+01,1.2710e-04
+3.0000e+01,1.3810e-04
+5.0000e+01,1.4960e-04
+7.0000e+01,1.5550e-04
+1.0000e+02,1.6030e-04
+2.0000e+02,1.6510e-04

@@ -1,0 +1,159 @@
+
+-------------------------------------------------------------
+MULTI-LAYER SHIELDING SIMULATION SOFTWARE (MULASSIS)
+-------------------------------------------------------------
+
+-------------------------------------------------------------
+Code Development Information
+-------------------------------------------------------------
+
+MULASSIS has been developed by    : Dr F Lei & Dr P Truscott, 
+                                    QinetiQ Ltd, UK
+  with the assistance of          : The Geant4 Collaboration
+MULASSIS development sponsored by : European Space Agency, 
+                                    Space Environments and
+                                    Effects Analysis Section
+
+MULASSIS version                  : tag ml-v01-26
+File creation date & time         : Mon Mar 27 01:44:40 2023
+
+
+
+-------------------------------------------------------------
+Material Definition:
+-------------------------------------------------------------
+
+There are 3 materials used:
+ Material:   Vacuum    density:  0.000 kg/m3   RadL: 204727512.315 pc   Nucl.Int.Length: 113427275.267 pc 
+                       Imean:  19.200 eV   temperature:   2.73 K  pressure:   0.00 atm
+
+   --->  Element: H (H)   Z =  1.0   N =   1.0   A =   1.01 g/mole
+         --->  Isotope:    H1   Z =  1   N =   1   A =   1.01 g/mole   abundance:  99.99 %
+         --->  Isotope:    H2   Z =  1   N =   2   A =   2.01 g/mole   abundance:   0.01 %
+          ElmMassFraction: 100.00 %  ElmAbundance 100.00 % 
+
+ Material: silicon_dioxide_(fused_quartz)    density:  2.550 g/cm3   RadL:  10.606 cm   Nucl.Int.Length:  37.591 cm 
+                       Imean: 125.663 eV 
+
+   --->  Element: Si (Si)   Z = 14.0   N =  28.1   A =  28.09 g/mole
+         --->  Isotope:  Si28   Z = 14   N =  28   A =  27.98 g/mole   abundance:  92.23 %
+         --->  Isotope:  Si29   Z = 14   N =  29   A =  28.98 g/mole   abundance:   4.68 %
+         --->  Isotope:  Si30   Z = 14   N =  30   A =  29.97 g/mole   abundance:   3.09 %
+          ElmMassFraction:  46.74 %  ElmAbundance  33.33 % 
+
+   --->  Element:  O ( O)   Z =  8.0   N =  16.0   A =  16.00 g/mole
+         --->  Isotope:   O16   Z =  8   N =  16   A =  15.99 g/mole   abundance:  99.76 %
+         --->  Isotope:   O17   Z =  8   N =  17   A =  17.00 g/mole   abundance:   0.04 %
+         --->  Isotope:   O18   Z =  8   N =  18   A =  18.00 g/mole   abundance:   0.20 %
+          ElmMassFraction:  53.26 %  ElmAbundance  66.67 % 
+
+ Material: gallium_arsenide    density:  5.310 g/cm3   RadL:   2.296 cm   Nucl.Int.Length:  27.466 cm 
+                       Imean: 340.641 eV 
+
+   --->  Element: Ga (Ga)   Z = 31.0   N =  69.7   A =  69.72 g/mole
+         --->  Isotope:  Ga69   Z = 31   N =  69   A =  68.93 g/mole   abundance:  60.11 %
+         --->  Isotope:  Ga71   Z = 31   N =  71   A =  70.92 g/mole   abundance:  39.89 %
+          ElmMassFraction:  48.20 %  ElmAbundance  50.00 % 
+
+   --->  Element: As (As)   Z = 33.0   N =  74.9   A =  74.92 g/mole
+         --->  Isotope:  As75   Z = 33   N =  75   A =  74.92 g/mole   abundance: 100.00 %
+          ElmMassFraction:  51.80 %  ElmAbundance  50.00 % 
+
+
+-------------------------------------------------------------
+Geometry Definition:
+-------------------------------------------------------------
+
+There are 3 physical volumes used (including the world volume which is PhysVol #1).
+
+PhyVol#  PhyVol Name     Start      Thickness  Material
+      2  Layer-1         -30.41 um  50.82 um   silicon_dioxide
+      3  Layer-2         20.41 um   10 um      gallium_arsenid
+
+-------------------------------------------------------------
+Physics Definition:
+-------------------------------------------------------------
+Simulation scenario : em_opt3
+Applied default cuts: 100 um 
+Production Cuts By Region:
+ Region: DefaultRegionForTheWorld
+  GammaCutLength    : 100 um 
+  ElectronCutLength    : 100 um 
+  PositronCutLength    : 100 um 
+  Cuts in Energy    : 
+    in Vacuum: 
+        gamma 990 eV     e- 990 eV     e+ 990 eV     p  10 keV
+    in silicon_dioxide_(fused_quartz): 
+        gamma 2.07333 keV    e- 132.358 keV    e+ 130.153 keV    p  10 keV
+    in gallium_arsenide: 
+        gamma 5.995 keV    e- 174.932 keV    e+ 170.292 keV    p  10 keV
+ Region: DefaultRegionForParallelWorld
+  GammaCutLength    : 100 um 
+  ElectronCutLength    : 100 um 
+  PositronCutLength    : 100 um 
+  Cuts in Energy    : 
+
+-------------------------------------------------------------
+Incident Particle Definition:
+-------------------------------------------------------------
+
+The incident particle type:       proton
+The incident position is:         (0.0000,0.0000,-0.0304) mm
+The number of particles fired is: 1.00e+02
+The incident particle fluence:    2.5880e+16 particles/cm2
+
+-------------------------------------------------------------
+Fluence Analysis:
+-------------------------------------------------------------
+ Outputed in the .csv file 
+
+-------------------------------------------------------------
+Non-Ionising Dose (NID) Analysis:
+-------------------------------------------------------------
+
+NID units = MeV/g
+
+Boundary  Thickness     Density      NIEL                     Total       Total       Proton      Proton      Neutron     Neutron     Pion        Pion        Electron    Electron
+                                     Function                 NID         Error       NID         Error       NID         Error       NID         Error       NID         Error
+2         10 um         5.31 g/cm3   JPL/NRL/NASA-2003 (GaAs) 1.1880e+13  8.7861e+12  1.1815e+13  8.7869e+12  0.0000e+00  0.0000e+00  0.0000e+00  0.0000e+00  6.4652e+10  2.4349e+10 
+-------------------------------------------------------------
+PHS Analysis:
+-------------------------------------------------------------
+ Outputed in the .csv file 
+
+-------------------------------------------------------------
+Dose Analysis:
+-------------------------------------------------------------
+
+No dose analysis output was requested
+
+
+-------------------------------------------------------------
+Dose Equivalent Analysis:
+-------------------------------------------------------------
+
+No dose equivalent analysis output was requested
+
+
+-------------------------------------------------------------
+Solar Cell Analysis (MC-SCREAM):
+-------------------------------------------------------------
+
+      Param Tag         n        Cp        Ce          Dxp          Dxe
+          Ipmax    0.0000    0.0000    0.0000     0.00e+00     0.00e+00
+            Isc    0.0000    0.0000    0.0000     0.00e+00     0.00e+00
+           Pmax    0.0000    0.0000    0.0000     0.00e+00     0.00e+00
+            Voc    0.0000    0.0000    0.0000     0.00e+00     0.00e+00
+          Vpmax    0.0000    0.0000    0.0000     0.00e+00     0.00e+00
+
+Damage units = MeV/g
+
+Boundary  Thickness     Density      NIEL                     Param   Total      Total     Proton     Proton    Electron   Electron   Degradation
+                                     Function                 set     Damage     Error     Damage     Error     Damage     Error      (P(d)/P0)
+2         10 um         5.31 g/cm3   JPL/NRL/NASA-2003 (GaAs) Ipmax   -nan       -nan 1.18e+13   8.79e+12 -nan       -nan       -nan
+                                                              Isc     -nan       -nan 1.18e+13   8.79e+12 -nan       -nan       -nan
+                                                              Pmax    -nan       -nan 1.18e+13   8.79e+12 -nan       -nan       -nan
+                                                              Voc     -nan       -nan 1.18e+13   8.79e+12 -nan       -nan       -nan
+                                                              Vpmax   -nan       -nan 1.18e+13   8.79e+12 -nan       -nan       -nan
+-------------------------------------------------------------
+Simulation time: 1.130 seconds.
