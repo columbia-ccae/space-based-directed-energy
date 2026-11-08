@@ -16,6 +16,7 @@ E = linspace(1, 6, 500);                     % photon energy [1e-19 J]
 p = (k/c)*(E/c).^(k-1).*exp(-(E/c).^k);
 
 f = figure('Units', 'pixels', 'Position', [100 100 580 405], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 set(f, 'DefaultAxesFontName', 'Arial', 'DefaultTextFontName', 'Arial');
 ax = axes(f); plot(ax, E, p, '-', 'LineWidth', 1.8, 'Color', [0.2 0.5 0.8]);
 xlim(ax, [1 6]); ylim(ax, [0 0.45]); grid(ax, 'on'); ax.XGrid = 'off'; ax.FontSize = 11;

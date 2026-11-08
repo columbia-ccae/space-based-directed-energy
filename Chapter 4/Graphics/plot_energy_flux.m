@@ -17,6 +17,7 @@ planck = @(lam) C1./(lam.^5.*(exp(C2./(lam*T)) - 1));    % W/m^2 per um
 lam = linspace(0.5, 50, 2000);
 
 f = figure('Units', 'pixels', 'Position', [100 100 852 394], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 set(f, 'DefaultAxesFontName', 'Arial', 'DefaultTextFontName', 'Arial');
 ax = axes(f); plot(ax, lam, planck(lam), 'k-', 'LineWidth', 1.5); hold(ax, 'on');
 plot(ax, pts, planck(pts), 'o', 'MarkerSize', 9, 'MarkerFaceColor', [0.2 0.6 0.85], 'MarkerEdgeColor', [0.1 0.3 0.5]);

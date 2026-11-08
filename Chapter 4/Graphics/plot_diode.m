@@ -11,6 +11,7 @@
 
 here = fileparts(mfilename('fullpath'));
 f = figure('Units', 'pixels', 'Position', [100 100 689 243], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 set(f, 'DefaultAxesFontName', 'Arial', 'DefaultTextFontName', 'Arial');
 ax = axes(f, 'Position', [0 0 1 1]); hold(ax, 'on'); axis(ax, 'equal', 'off');
 lw = 1.4; fs = 13;

@@ -13,6 +13,7 @@
 
 here = fileparts(mfilename('fullpath'));
 f = figure('Units', 'pixels', 'Position', [100 100 1548 432], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 ax = axes(f, 'Position', [0 0 1 1], 'Visible', 'off'); xlim(ax, [0 1]); ylim(ax, [0 1]);
 fs = 21; k = '2\pi n_A\,(zZe^2)^2\,\frac{E^2}{p^2 M c^4}';
 text(ax, 0.01, 0.88, ['$\displaystyle -\left(\frac{dE}{dx}\right)_{\mathrm{nucl}} \approx ' k ...

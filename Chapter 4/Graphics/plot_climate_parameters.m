@@ -13,6 +13,7 @@
 
 here = fileparts(mfilename('fullpath'));
 f = figure('Units', 'pixels', 'Position', [100 100 639 183], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 ax = axes(f, 'Position', [0 0 1 1], 'Visible', 'off'); xlim(ax, [0 1]); ylim(ax, [0 1]);
 col = {'\textbf{Inward flux:}', '\textbf{Outward flux:}', '\textbf{Conductive heat transfer:}'};
 val = {{'$\alpha_s = 0.11$', '$t_a = 0.53$', '$\alpha_a = 0.3$'}, {'${t''}_a = 0.06$', '${\alpha''}_a = 0.31$'}, ...

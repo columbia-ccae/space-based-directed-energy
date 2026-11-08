@@ -13,6 +13,7 @@
 
 here = fileparts(mfilename('fullpath'));
 f = figure('Units', 'pixels', 'Position', [100 100 728 254], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 ax = axes(f, 'Position', [0 0 1 1], 'Visible', 'off'); xlim(ax, [0 1]); ylim(ax, [0 1]);
 text(ax, 0.02, 0.78, ['$\displaystyle -\left(\frac{dE}{dx}\right)^{\mathrm{Mott}}_{\mathrm{nucl}} = n_A \int_0^{T_{max}} ' ...
     '\frac{d\sigma^{\mathrm{Mott}}_{sc,F,CoM}(T)}{dT}\,T\,dT \qquad (1)$'], 'Interpreter', 'latex', 'FontSize', 15);

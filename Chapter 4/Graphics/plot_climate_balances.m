@@ -13,6 +13,7 @@
 
 here = fileparts(mfilename('fullpath'));
 f = figure('Units', 'pixels', 'Position', [100 100 960 124], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 ax = axes(f, 'Position', [0 0 1 1], 'Visible', 'off'); xlim(ax, [0 1]); ylim(ax, [0 1]);
 e1 = ['$\displaystyle \textrm{Surface:}\quad t_a(1-\alpha_s)\frac{S_0}{4} + \sigma T_a^4 + {\alpha''}_a\,\sigma T_s^4 ' ...
       '= \sigma T_s^4 + C\,(T_s - T_a) \qquad (1)$'];

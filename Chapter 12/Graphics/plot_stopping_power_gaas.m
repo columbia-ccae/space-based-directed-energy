@@ -13,6 +13,7 @@
 
 here = fileparts(mfilename('fullpath'));
 f = figure('Units', 'pixels', 'Position', [100 100 1958 204], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 ax = axes(f, 'Position', [0 0 1 1], 'Visible', 'off'); xlim(ax, [0 1]); ylim(ax, [0 1]);
 text(ax, 0.01, 0.68, ['$\displaystyle \left(\frac{dE_{\mathrm{nucl}}}{d\chi}\right)_{\mathrm{GaAs}} = ' ...
     '\frac{A_{\mathrm{Ga}}}{A_{\mathrm{Ga}}+A_{\mathrm{As}}}\left(\frac{dE_{\mathrm{nucl}}}{d\chi}\right)_{\mathrm{Ga}} + ' ...

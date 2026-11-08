@@ -16,6 +16,7 @@ T = readtable(fullfile(here, 'displacement_energy_ionascut2002.csv'), 'CommentSt
 dirB = T.group == "direct"; indB = T.group == "indirect"; gan = T.group == "this work";
 
 f = figure('Units', 'pixels', 'Position', [100 100 635 497], 'Color', 'w');
+if isprop(f, 'Theme'), f.Theme = 'light'; end      % R2025a and later: no dark theme in print
 set(f, 'DefaultAxesFontName', 'Arial', 'DefaultTextFontName', 'Arial');
 ax = axes(f); hold(ax, 'on'); set(ax, 'XScale', 'log', 'YScale', 'log', 'FontSize', 11, 'Box', 'on');
 xf = linspace(0.145, 0.29, 100);
