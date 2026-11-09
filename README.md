@@ -49,4 +49,4 @@ We used Claude Opus 5.5 (Anthropic) to help review and refine the code before pu
 
 ## Contact
 
-Questions and corrections are welcome as issues in this repository, or by e-mail to Matthias Preindl, matthias.preindl@columbia.edu.
+Questions and corrections are welcome as issues in this repository.

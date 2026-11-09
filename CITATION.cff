@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the book."
+type: software
+title: "Space-Based Directed Energy: Power Electronic Systems, Science & Solutions"
+authors:
+  - family-names: Peters
+    given-names: A. R.
+  - family-names: Preindl
+    given-names: M.
+license: CC-BY-SA-4.0
+repository-code: "https://gitlab.com/ccae_public/space-based-directed-energy"
+preferred-citation:
+  type: book
+  title: "Space-Based Directed Energy: Power Electronic Systems, Science & Solutions"
+  authors:
+    - family-names: Peters
+      given-names: A. R.
+    - family-names: Preindl
+      given-names: M.
+  publisher:
+    name: Springer Nature
+  year: 2027
