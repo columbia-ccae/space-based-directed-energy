@@ -16,6 +16,6 @@ R.r                                                                       % rema
 
 ## Not included
 
-NRL's SCREAM program (Messenger et al., 35th IEEE PVSC, 2010), which the book also uses, is not public; SPENVIS offers MC-SCREAM, and ddd-scream does the same calculation. Our SCREAM input files are not included either; the trapped-particle spectra for circular orbits from 1,000 to 36,000 km are on the altitude sheets of the Chapter 12 NIEL and SCREAM Tool workbook.
+NRL's SCREAM program (Messenger et al., 35th IEEE PVSC, 2010), which the book also uses, is not public; SPENVIS offers MC-SCREAM, and ddd-scream does the same calculation. Our SCREAM input files are not included either; the trapped-particle spectra for circular orbits from 1,000 to 36,000 km are on the altitude sheets of the Chapter 12 NIEL and SCREAM Tool workbook, and `Chapter 12/Graphics/plot_integral_fluence.m` draws them (the book's Figures 16–19).
 
 The COMSOL particle-tracing illustrations were made with COMSOL Multiphysics 6.1 and its Particle Tracing Module, from two Application Library models: *Motion of Trapped Protons in Earth's Magnetic Field* (10 MeV protons, 30° pitch angle) and *Ion Range Benchmark* (proton energies from 1 keV to 100 MeV, with GaAs, GaN and a coverglass added). Our model files are not included.
