@@ -49,4 +49,4 @@ We used Claude Opus 5.5 (Anthropic) to help review and refine the code before pu
 
 ## Contact
 
-Questions and corrections are welcome as issues in this repository.
+Questions and corrections are welcome as issues and merge requests in the repository [https://gitlab.com/ccae-public/space-based-directed-energy](https://gitlab.com/ccae-public/space-based-directed-energy).
